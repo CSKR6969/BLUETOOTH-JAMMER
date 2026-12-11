@@ -36,3 +36,7 @@ This repository presents an academic case study. It does not authorize interfere
 ## Project Status
 
 Documentation is being prepared for this portfolio.
+
+## My Contribution
+
+I completed the hardware wiring, firmware implementation, testing, troubleshooting, and project documentation.
