@@ -40,3 +40,8 @@ Documentation is being prepared for this portfolio.
 ## My Contribution
 
 I completed the hardware wiring, firmware implementation, testing, troubleshooting, and project documentation.
+
+## Project Materials
+
+- [Project report](Bluetooth_jammer.docx)
+- [Demo video](DEMO.mp4)
