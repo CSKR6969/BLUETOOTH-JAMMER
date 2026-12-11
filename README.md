@@ -35,7 +35,7 @@ This repository presents an academic case study. It does not authorize interfere
 
 ## Project Status
 
-Documentation is being prepared for this portfolio.
+Documentation is prepared for this portfolio.
 
 ## My Contribution
 
